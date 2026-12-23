@@ -1,0 +1,48 @@
+/* Style du Pied de Page */
+footer {
+    margin-top: 50px;
+    padding: 30px 0;
+    background-color: #004a99; /* Bleu institutionnel ENASTIC */
+    color: white;
+    text-align: center;
+    border-radius: 8px 8px 0 0;
+    font-size: 0.9em;
+    border-top: 3px solid #ffd700; /* Petite ligne dorée pour le style */
+}
+
+.footer-content p {
+    margin: 10px 0;
+    background: transparent; /* Suppression du bloc bleu sur le texte seul */
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 15px 0;
+}
+
+.social-item {
+    color: #ffffff; /* Texte blanc pour lisibilité sur fond bleu */
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.social-item:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: #ffd700; /* Or au survol */
+    text-decoration: none;
+}
+
+/* Responsive : colonnes sur mobile */
+@media (max-width: 600px) {
+    .social-links {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+}
